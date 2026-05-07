@@ -1,0 +1,105 @@
+---
+title: "Reveal.js Presentation"
+author: "Hakan"
+format:
+  revealjs:
+    theme: night
+    transition: slide
+    slide-number: true
+    controls: true
+    progress: true
+---
+
+# Introduction
+
+## What is Reveal.js?
+
+Reveal.js is a framework for creating presentations with HTML.
+
+- It runs in the browser
+- It supports Markdown
+- It supports themes and transitions
+- It can be published online with GitHub Pages
+
+## Why Reveal.js?
+
+Reveal.js is useful because the presentation becomes a web page.
+
+This means it can be opened with a link instead of sending a PowerPoint file.
+
+---
+
+# Markdown Formatting
+
+## Basic Markdown
+
+This slide uses Markdown formatting.
+
+**Bold text**
+
+*Italic text*
+
+- First point
+- Second point
+- Third point
+
+## Code Example
+
+```html
+<section>
+  <h2>Hello Reveal.js</h2>
+  <p>This is a web-based slide.</p>
+</section>
+```
+
+---
+
+# Images
+
+## Image Slide
+
+This slide includes an image.
+
+![](https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900)
+
+## Image Explanation
+
+The image is related to web development.
+
+Using images makes the presentation more interesting.
+
+---
+
+# Navigation
+
+## Horizontal Navigation
+
+Use the right and left arrow keys to move between main topics.
+
+Example:
+
+Introduction → Markdown → Images → Navigation → Conclusion
+
+## Vertical Navigation
+
+Use the up and down arrow keys to move inside the same topic.
+
+This presentation has both horizontal and vertical navigation.
+
+---
+
+# Conclusion
+
+## Summary
+
+This presentation includes:
+
+- More than 5 slides
+- Markdown formatting
+- An image
+- A non-default Reveal.js theme
+- Horizontal and vertical navigation
+
+## Final Slide
+
+Thank you for visiting.
